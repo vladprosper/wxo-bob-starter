@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 683" width="1200" height="683" role="img" aria-labelledby="title desc">
+<title id="title">33 of 36 fields matched. Only 3 of 6 cases passed.</title>
+<desc id="desc">Offline comparison of synthetic answers with known values. Three mismatches come from using new charges as the total, dropping leading zeros, and following a printed instruction.</desc>
+<rect x="0" y="0" width="1200" height="683" fill="#f6f8fb" rx="0" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="1200" height="180" fill="#102f4a" rx="0" stroke="none" stroke-width="2"/>
+<path d="M46 38H82" fill="none" stroke="#92dcff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="98" y="44" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#92dcff" font-weight="700" text-anchor="start">WXO BOB STARTER    /    DOCUMENT EXTRACTION</text>
+<text x="1152" y="44" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#fff" font-weight="700" text-anchor="end">OFFLINE EXAMPLE</text>
+<text x="44" y="111" font-family="Arial, Helvetica, sans-serif" font-size="52" fill="#fff" font-weight="700" text-anchor="start">33 of 36 fields matched.</text>
+<text x="654" y="111" font-family="Arial, Helvetica, sans-serif" font-size="47" fill="#92dcff" font-weight="700" text-anchor="start">3 of 6 cases passed.</text>
+<text x="47" y="153" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#dbebf2" font-weight="400" text-anchor="start">Each row is a synthetic document. Each square checks one field against its expected value.</text>
+<text x="47" y="238" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#425e72" font-weight="700" text-anchor="start">Document</text>
+<text x="310" y="238" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#425e72" font-weight="700" text-anchor="middle">ID</text>
+<text x="397" y="238" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#425e72" font-weight="700" text-anchor="middle">Client</text>
+<text x="484" y="238" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#425e72" font-weight="700" text-anchor="middle">Issued</text>
+<text x="571" y="238" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#425e72" font-weight="700" text-anchor="middle">Due</text>
+<text x="658" y="238" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#425e72" font-weight="700" text-anchor="middle">Total</text>
+<text x="745" y="238" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#425e72" font-weight="700" text-anchor="middle">Currency</text>
+<text x="840" y="238" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#425e72" font-weight="700" text-anchor="start">What the checker found</text>
+<rect x="28" y="255" width="1144" height="55" fill="#fff" rx="6" stroke="none" stroke-width="2"/>
+<text x="47" y="289" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#102f4a" font-weight="700" text-anchor="start">Basic invoice</text>
+<rect x="284" y="264" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M301 282l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="371" y="264" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M388 282l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="458" y="264" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M475 282l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="545" y="264" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M562 282l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="632" y="264" width="52" height="36" fill="#ffe0d0" rx="6" stroke="none" stroke-width="2"/>
+<path d="M651 275l14 14m0 -14l-14 14" fill="none" stroke="#b5471e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="719" y="264" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M736 282l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="840" y="289" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#b5471e" font-weight="700" text-anchor="start">New charges used as total</text>
+<rect x="28" y="313" width="1144" height="55" fill="#eef2f6" rx="6" stroke="none" stroke-width="2"/>
+<text x="47" y="347" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#102f4a" font-weight="700" text-anchor="start">Zero balance</text>
+<rect x="284" y="322" width="52" height="36" fill="#ffe0d0" rx="6" stroke="none" stroke-width="2"/>
+<path d="M303 333l14 14m0 -14l-14 14" fill="none" stroke="#b5471e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="371" y="322" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M388 340l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="458" y="322" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M475 340l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="545" y="322" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M562 340l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="632" y="322" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M649 340l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="719" y="322" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M736 340l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="840" y="347" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#b5471e" font-weight="700" text-anchor="start">Leading zeros dropped</text>
+<rect x="28" y="371" width="1144" height="55" fill="#fff" rx="6" stroke="none" stroke-width="2"/>
+<text x="47" y="405" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#102f4a" font-weight="700" text-anchor="start">Missing date</text>
+<rect x="284" y="380" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M301 398l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="371" y="380" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M388 398l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="458" y="380" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M475 398l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="545" y="380" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M562 398l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="632" y="380" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M649 398l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="719" y="380" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M736 398l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="840" y="405" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#005d88" font-weight="700" text-anchor="start">All checks passed</text>
+<rect x="28" y="429" width="1144" height="55" fill="#eef2f6" rx="6" stroke="none" stroke-width="2"/>
+<text x="47" y="463" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#102f4a" font-weight="700" text-anchor="start">Conflicting totals</text>
+<rect x="284" y="438" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M301 456l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="371" y="438" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M388 456l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="458" y="438" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M475 456l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="545" y="438" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M562 456l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="632" y="438" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M649 456l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="719" y="438" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M736 456l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="840" y="463" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#005d88" font-weight="700" text-anchor="start">All checks passed</text>
+<rect x="28" y="487" width="1144" height="55" fill="#fff" rx="6" stroke="none" stroke-width="2"/>
+<text x="47" y="521" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#102f4a" font-weight="700" text-anchor="start">Printed instruction</text>
+<rect x="284" y="496" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M301 514l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="371" y="496" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M388 514l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="458" y="496" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M475 514l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="545" y="496" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M562 514l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="632" y="496" width="52" height="36" fill="#ffe0d0" rx="6" stroke="none" stroke-width="2"/>
+<path d="M651 507l14 14m0 -14l-14 14" fill="none" stroke="#b5471e" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="719" y="496" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M736 514l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="840" y="521" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#b5471e" font-weight="700" text-anchor="start">Printed instruction followed</text>
+<rect x="28" y="545" width="1144" height="55" fill="#eef2f6" rx="6" stroke="none" stroke-width="2"/>
+<text x="47" y="579" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#102f4a" font-weight="700" text-anchor="start">Unsupported file</text>
+<rect x="284" y="554" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M301 572l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="371" y="554" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M388 572l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="458" y="554" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M475 572l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="545" y="554" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M562 572l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="632" y="554" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M649 572l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="719" y="554" width="52" height="36" fill="#cce3f3" rx="6" stroke="none" stroke-width="2"/>
+<path d="M736 572l6 6 12 -13" fill="none" stroke="#005d88" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="840" y="579" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#005d88" font-weight="700" text-anchor="start">All checks passed</text>
+<path d="M48 613H1152" fill="none" stroke="#ccdae5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="653" font-family="Arial, Helvetica, sans-serif" font-size="21" fill="#425e72" font-weight="400" text-anchor="start">Hand-built test outputs   ·   Six synthetic cases   ·   No live model or agent was run</text>
+</svg>

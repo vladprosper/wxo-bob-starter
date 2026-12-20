@@ -9,6 +9,19 @@ This repository grew out of a document-workflow teaching exercise. Its most
 useful lesson was concrete: a visible PDF, a healthy container and a plausible
 agent answer are three different kinds of evidence.
 
+## A valid answer can still contain the wrong amount
+
+One synthetic bill lists both new charges and the total due. The hand-built
+test response puts the new charges in the total field. The JSON is valid,
+but the amount is wrong. Two other documents each have one incorrect field.
+
+[![The offline checker matched 33 of 36 fields. Three of six cases passed. The other cases used new charges as the total, lost leading zeros or followed a printed instruction.](docs/extraction-check.svg)](docs/EVALUATION.md)
+
+A case passes when the response matches the expected behavior for that
+document. For an unsupported file, correctly reporting that extraction
+failed is a pass. These are [offline test examples](docs/EVALUATION.md)
+with deliberately constructed outputs. They do not measure live agent accuracy.
+
 ## What you need
 
 **Offline tools:** Python 3.11+ and this checkout are sufficient for staging,
@@ -50,11 +63,6 @@ answer-bearing evaluation guide. The walkthrough explains this separation.
 | Configure project-specific Orchestrate guidance in Bob | [Starter](docs/STARTER.md) | Mode, skill, project profile and a live acceptance checklist |
 | Check whether extracted fields match a document | [Evaluation kit](docs/EVALUATION.md) | Six synthetic cases, strict JSON contract and field-level differences |
 | Diagnose a setup that starts but cannot extract | [Readiness guide](docs/READINESS.md) | Role-aware service checks and explicit passed/failed/unverified results |
-
-For example, an extraction can return new charges instead of total due while
-producing perfectly valid JSON. The evaluator catches that difference. It also
-catches lost leading zeros, missing cases and an invented amount prompted by
-text inside a document.
 
 ## Run the offline examples
 
